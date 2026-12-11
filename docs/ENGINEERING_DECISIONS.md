@@ -172,7 +172,7 @@ undocumented is worse.
 | CI runs tests + the gate, not the full pipeline | End-to-end runs need API credentials, so CI verifies the deterministic half only. |
 | Pure logic is coupled to the SDK import | `src/agent/tools/__init__.py` imports `claude_agent_sdk` at module scope, so testing `_apply_op` requires the package installed even though no API call is made. Decoupling it is on the roadmap. |
 | `test_pipeline_tools.py` re-implements 8 ops inline | It is an end-to-end shape check, not a test of shipped code. `test_clean_ops.py` was added to cover the real `_apply_op` — all 15 operations — so a regression in `clean.py` fails the build. |
-| Benchmark datasets are synthetic | Defects are injected and counted, which is what makes recall measurable — but synthetic defects are not field defects. |
+| Two of the five benchmark datasets (healthcare, sales) are synthetic | Their defects are injected and counted, which is what makes recall measurable — but synthetic defects are not field defects. |
 
 ---
 

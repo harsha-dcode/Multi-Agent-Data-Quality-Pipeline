@@ -437,7 +437,9 @@ committed case study.
   analytics-expert.md        # Stage 9 analysis; produced every insights_report.md
   pipeline-orchestrator.md   # Interactive 9-stage orchestration variant
 case_studies/            # 5 benchmark runs: artifacts + the scripts that made them
-src/agent/               # Reusable pipeline tools, exercised by the test suite
+src/agent/               # Reusable SDK tools, exercised by the test suite. Not used for the benchmark runs.
+                         # Its prompt (prompts/system.md) is an earlier one that still imputes by mode/median;
+                         # the specification above forbids that unless the brief asks for it.
 docs/                    # Framework, ADRs, architecture, stage reference
 tests/                   # 36 logic tests — no API key required
 check_run_complete.py    # Model-free run gate
