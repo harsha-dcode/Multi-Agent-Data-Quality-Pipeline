@@ -54,9 +54,10 @@ reproduce the run.
 | telecom | `telecom_churn.csv` | `9ba8203038355a2a` |
 | sales | `messy_sales.csv` | `79f672119c134d5d` |
 
-The healthcare and sales datasets are synthetic with **deliberately injected and
-counted** defects, which is what makes recall measurable rather than asserted —
-a defect the pipeline misses is a defect somebody can point at.
+The healthcare and sales datasets are synthetic, with defects added outside this
+repository. No ledger of the injected defects is kept, so recall against the
+injected set is not measured. What is measured is what the pipeline caught, and
+every such number can be traced to the run's own artifacts.
 
 ## What each directory contains
 

@@ -495,7 +495,7 @@ Here because a reviewer will find them anyway.
 | CSV ingestion only | Extractor interface exists; DB/object-store connectors unimplemented. |
 | Single-machine in-memory pandas | Fine to ~10M rows; no distributed execution path. |
 | CI covers tests + gate, not end-to-end runs | End-to-end needs API credentials. |
-| Two benchmark datasets are synthetic | Injected, counted defects make recall measurable, but synthetic defects are not field defects. |
+| Two benchmark datasets are synthetic | Defects were added outside this repo and no ledger is kept, so recall is not measured. Synthetic defects are not field defects. |
 
 Roadmap, ordered by how much each one reduces the risk of a silent failure:
 move the remaining validation checks from the specification into executor code,
